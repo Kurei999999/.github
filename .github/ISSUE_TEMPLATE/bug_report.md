@@ -1,24 +1,24 @@
 ---
-name: バグ報告
-about: 不具合の報告
+name: Bug report
+about: Report something that isn't working
 title: "[Bug] "
 labels: bug
 ---
 
-## 何が起きたか
+## What happened
 
 
-## 再現手順
+## Steps to reproduce
 1. 
 2. 
 
-## 期待する動作
+## Expected behavior
 
 
-## 実際の動作
-<!-- エラーメッセージやログがあれば貼る -->
+## Actual behavior
+<!-- Paste error messages or logs if you have them -->
 
 
-## 環境
+## Environment
 - OS:
-- バージョン / コミット:
+- Version / commit:

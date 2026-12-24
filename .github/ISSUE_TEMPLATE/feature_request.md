@@ -1,25 +1,25 @@
 ---
-name: 機能リクエスト
-about: 使う人から見て何かが変わる新機能や改善
+name: Feature request
+about: A new feature or improvement that users will notice
 title: "[Feature] "
 labels: enhancement
 ---
 
-## 目的・背景
-<!-- 何に困っていて、なぜ必要か -->
+## Background
+<!-- What is the problem, and why does it matter? -->
 
 
-## 提案する機能
-<!-- どう動いてほしいか -->
+## Proposed feature
+<!-- How should it work? -->
 
 
-## 完了条件
+## Acceptance criteria
 - [ ] 
 - [ ] 
 
-## 代替案
-<!-- 他に考えた方法があれば -->
+## Alternatives
+<!-- Other approaches you considered -->
 
 
-## メモ
-<!-- 参考リンク、関連 Issue など -->
+## Notes
+<!-- Links, related issues, etc. -->

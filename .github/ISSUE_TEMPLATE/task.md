@@ -1,20 +1,20 @@
 ---
-name: タスク
-about: 使う人から見て変わらない裏側の作業（リファクタ、設定、調査など）
+name: Task
+about: Behind-the-scenes work users won't notice (refactoring, setup, research)
 title: "[Task] "
 ---
 
-## 目的
-<!-- なぜやるのか -->
+## Goal
+<!-- Why are we doing this? -->
 
 
-## やること
+## To do
 - [ ] 
 - [ ] 
 
-## 完了条件
-<!-- どうなったら終わりか -->
+## Definition of done
+<!-- What does "finished" look like? -->
 
 
-## メモ
-<!-- 参考リンク、関連 Issue など -->
+## Notes
+<!-- Links, related issues, etc. -->
